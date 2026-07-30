@@ -48,7 +48,7 @@ export default function Layout() {
         text: "Request a Free Quote",
         href: "#contact",
       }}
-     navItems={navItems} />
+     navItems={[]} />
       </SectionErrorBoundary>
       <main className="flex-grow">
         <Outlet />

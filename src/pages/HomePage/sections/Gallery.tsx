@@ -10,55 +10,12 @@ export default function GallerySection(): React.JSX.Element {
     <div id="gallery" data-section="gallery">
         <SectionErrorBoundary name="gallery">
               <FeaturesRevealCardsBento
-          tag="OUR PORTFOLIO"
-          title="Craftsmanship in Detail"
-          description="A showcase of completed projects that reflect our commitment to excellence."
-          items={[
-            {
-              title: "Staircase",
-              description: "Custom stair fabrication.",
-              href: "#",
-              imageSrc: "http://img.b2bpic.net/free-photo/cutting-metal-with-plasma-equipment_176420-4778.jpg",
-            },
-            {
-              title: "Artwork",
-              description: "Custom architectural work.",
-              href: "#",
-              imageSrc: "http://img.b2bpic.net/free-photo/aged-caucasian-blacksmith-wearing-safety-apron-gloves-forging-steel-anvil-with-heavy-hammer-manual-work-forge-manufacturing-concept_7502-9477.jpg",
-            },
-            {
-              title: "Frame",
-              description: "Structural reinforcement.",
-              href: "#",
-              imageSrc: "http://img.b2bpic.net/free-photo/industrial-workers-working-factory-hall-with-metal_342744-234.jpg",
-            },
-            {
-              title: "Entrance",
-              description: "Steel security gate.",
-              href: "#",
-              imageSrc: "http://img.b2bpic.net/free-photo/contrasting-outdoor-textures_23-2149702198.jpg",
-            },
-            {
-              title: "Detail",
-              description: "Precision TIG welding.",
-              href: "#",
-              imageSrc: "http://img.b2bpic.net/free-photo/iron-isolated-white-background_93675-132714.jpg",
-            },
-            {
-              title: "Furniture",
-              description: "Custom metal framing.",
-              href: "#",
-              imageSrc: "http://img.b2bpic.net/free-photo/abstract-blue-metallic-texture-perforated-metal-background_1048-6353.jpg",
-            },
-            {
-              title: "Projects",
-              description: "View all our works.",
-              href: "#",
-              imageSrc: "http://img.b2bpic.net/free-photo/arc-welding-steel-construction-site_2831-688.jpg",
-            },
-          ]}
-          textAnimation="fade"
-        />
+        tag="OUR PORTFOLIO"
+        title="Craftsmanship in Detail"
+        description="A showcase of completed projects that reflect our commitment to excellence."
+        items={[{"imageSrc":"https://storage.googleapis.com/webild/users/user_3GTaMoXuYSTqX2LVBuutSAbAz5R/uploaded-1785450180539-lmml0t9d.png","title":"Staircase","href":"#","description":"Custom stair fabrication."},{"title":"Artwork","description":"Custom architectural work.","href":"#","imageSrc":"http://img.b2bpic.net/free-photo/aged-caucasian-blacksmith-wearing-safety-apron-gloves-forging-steel-anvil-with-heavy-hammer-manual-work-forge-manufacturing-concept_7502-9477.jpg"},{"imageSrc":"http://img.b2bpic.net/free-photo/cutting-metal-with-plasma-equipment_176420-4778.jpg","href":"#","title":"Frame","description":"Structural reinforcement."},{"href":"#","title":"Entrance","imageSrc":"http://img.b2bpic.net/free-photo/contrasting-outdoor-textures_23-2149702198.jpg","description":"Steel security gate."},{"href":"#","title":"Detail","description":"Precision TIG welding.","imageSrc":"http://img.b2bpic.net/free-photo/iron-isolated-white-background_93675-132714.jpg"},{"description":"Custom metal framing.","imageSrc":"http://img.b2bpic.net/free-photo/abstract-blue-metallic-texture-perforated-metal-background_1048-6353.jpg","href":"#","title":"Furniture"},{"description":"View all our works.","title":"Projects","imageSrc":"http://img.b2bpic.net/free-photo/arc-welding-steel-construction-site_2831-688.jpg","href":"#"}]}
+        textAnimation="fade"
+      />
         </SectionErrorBoundary>
       </div>
   );
