@@ -15,7 +15,7 @@ export default function WhyUsSection(): React.JSX.Element {
           description="We don't just build metal; we build relationships grounded in quality and performance."
           metrics={[
             {
-              value: "15+",
+              value: "_+",
               title: "Years Experience",
               description: "Decades of mastery in high-stakes welding projects.",
               imageSrc: "http://img.b2bpic.net/free-photo/man-protective-mask-is-cutting-metal-sparks-are-flying-away_613910-17226.jpg",
