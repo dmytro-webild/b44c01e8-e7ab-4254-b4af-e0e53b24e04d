@@ -21,7 +21,7 @@ export default function WhyUsSection(): React.JSX.Element {
               imageSrc: "http://img.b2bpic.net/free-photo/man-protective-mask-is-cutting-metal-sparks-are-flying-away_613910-17226.jpg",
             },
             {
-              value: "500+",
+              value: "_+",
               title: "Projects Completed",
               description: "Proven track record with commercial and residential clients.",
               imageSrc: "http://img.b2bpic.net/free-photo/dark-grunge-with-cutout-showing-perforated-metal_1048-10847.jpg",
