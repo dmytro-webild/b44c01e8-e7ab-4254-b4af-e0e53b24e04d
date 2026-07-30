@@ -14,7 +14,7 @@ export default function ContactSection(): React.JSX.Element {
           text="Request a free quote today and let's build something exceptional together."
           primaryButton={{
             text: "Contact Us Now",
-            href: "mailto:info@legacywelding.com",
+            href: "mailto:legacywelding@gmail.com",
           }}
           secondaryButton={{
             text: "Call (530) 353-5733",
