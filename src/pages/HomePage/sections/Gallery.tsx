@@ -5,6 +5,12 @@ import React from 'react';
 import FeaturesRevealCardsBento from '@/components/sections/features/FeaturesRevealCardsBento';
 import SectionErrorBoundary from "@/components/ui/SectionErrorBoundary";
 
+type FeatureItem = {
+  title: string;
+  description: string;
+  href: string;
+} & ({ imageSrc: string; videoSrc?: never } | { videoSrc: string; imageSrc?: never });
+
 export default function GallerySection(): React.JSX.Element {
   return (
     <div id="gallery" data-section="gallery">
@@ -13,7 +19,44 @@ export default function GallerySection(): React.JSX.Element {
         tag="OUR PORTFOLIO"
         title="Craftsmanship in Detail"
         description="A showcase of completed projects that reflect our commitment to excellence."
-        items={[{"imageSrc":"https://storage.googleapis.com/webild/users/user_3GTaMoXuYSTqX2LVBuutSAbAz5R/uploaded-1785450180539-lmml0t9d.png","title":"Staircase","href":"#","description":"Custom stair fabrication."},{"title":"Artwork","description":"Custom architectural work.","href":"#","imageSrc":"https://images.pexels.com/photos/37785339/pexels-photo-37785339.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=37785339"},{"imageSrc":"http://img.b2bpic.net/free-photo/cutting-metal-with-plasma-equipment_176420-4778.jpg","href":"#","title":"Frame","description":"Structural reinforcement."},{"href":"#","title":"Entrance","imageSrc":"https://storage.googleapis.com/webild/users/user_3GTaMoXuYSTqX2LVBuutSAbAz5R/uploaded-1785450766652-30161gpz.png","description":"All types of steel gates."},{"href":"#","title":"Detail","description":"Precision TIG welding.","imageSrc":"http://img.b2bpic.net/free-photo/iron-isolated-white-background_93675-132714.jpg"},{"description":"Custom metal framing.","imageSrc":"http://img.b2bpic.net/free-photo/abstract-blue-metallic-texture-perforated-metal-background_1048-6353.jpg","href":"#","title":"Furniture"},{"description":"View all our works.","title":"Projects","imageSrc":"http://img.b2bpic.net/free-photo/arc-welding-steel-construction-site_2831-688.jpg","href":"https://www.google.com/maps/place/Cobex+Construction+Group/@38.7474573,-121.3165316,13z/data=!3m1!5s0x809b203d41f17865:0xd98ec761e602527!4m10!1m2!2m1!1sroofing!3m6!1s0x809b222146f467a5:0xf2b0411e2090a0c8!8m2!3d38.7474573!4d-121.2444338!15sCgdyb29maW5nWgkiB3Jvb2ZpbmeSARJyb29maW5nX2NvbnRyYWN0b3KaASRDaGREU1VoTk1HOW5TMFZKUTBGblNVUnVlVXRUVlhKblJSQULgAQD6AQQIJxBI!16s%2Fg%2F11f_j04qzr?entry=ttu&g_ep=EgoyMDI2MDcyNy4wIKXMDSoASAFQAw%3D%3D"}]}
+        items={[
+          {
+            "imageSrc": "https://storage.googleapis.com/webild/users/user_3GTaMoXuYSTqX2LVBuutSAbAz5R/uploaded-1785450180539-lmml0t9d.png",
+            "title": "Staircase",
+            "href": "#",
+            "description": "Custom stair fabrication."
+          },
+          {
+            "title": "Artwork",
+            "description": "Custom architectural work.",
+            "href": "#",
+            "imageSrc": "https://images.pexels.com/photos/37785339/pexels-photo-37785339.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=37785339"
+          },
+          {
+            "imageSrc": "http://img.b2bpic.net/free-photo/cutting-metal-with-plasma-equipment_176420-4778.jpg",
+            "href": "#",
+            "title": "Frame",
+            "description": "Structural reinforcement."
+          },
+          {
+            "href": "#",
+            "title": "Entrance",
+            "imageSrc": "https://storage.googleapis.com/webild/users/user_3GTaMoXuYSTqX2LVBuutSAbAz5R/uploaded-1785450766652-30161gpz.png",
+            "description": "All types of steel gates."
+          },
+          {
+            "href": "#",
+            "title": "Detail",
+            "description": "Precision TIG welding.",
+            "imageSrc": "http://img.b2bpic.net/free-photo/iron-isolated-white-background_93675-132714.jpg"
+          },
+          {
+            "description": "Custom metal framing.",
+            "imageSrc": "http://img.b2bpic.net/free-photo/abstract-blue-metallic-texture-perforated-metal-background_1048-6353.jpg",
+            "href": "#",
+            "title": "Furniture"
+          }
+        ] as unknown as [FeatureItem, FeatureItem, FeatureItem, FeatureItem, FeatureItem, FeatureItem, FeatureItem]}
         textAnimation="fade"
       />
         </SectionErrorBoundary>
