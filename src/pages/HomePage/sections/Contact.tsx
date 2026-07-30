@@ -17,7 +17,7 @@ export default function ContactSection(): React.JSX.Element {
             href: "mailto:info@legacywelding.com",
           }}
           secondaryButton={{
-            text: "Call (555) 123-4567",
+            text: "Call (530) 353-5733",
             href: "tel:5551234567",
           }}
           textAnimation="slide-up"
