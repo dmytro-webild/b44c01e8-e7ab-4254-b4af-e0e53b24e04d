@@ -13,7 +13,7 @@ export default function AboutSection(): React.JSX.Element {
         tag="ABOUT LEGACY"
         title="Built on Reliability and Expertise"
         description="With years of industrial experience, Legacy Welding & Fabrication & Fabrication provides the highest standards in custom metal work. From structural integrity to custom residential fabrication, we are the partner you trust for quality that lasts."
-        imageSrc="https://storage.googleapis.com/webild/users/user_3GTaMoXuYSTqX2LVBuutSAbAz5R/uploaded-1785449153336-laeuvf4d.png"
+        imageSrc="https://images.pexels.com/photos/10414799/pexels-photo-10414799.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=10414799"
         textAnimation="slide-up"
       />
         </SectionErrorBoundary>
