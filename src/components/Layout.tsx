@@ -30,10 +30,6 @@ export default function Layout() {
   {
     "name": "Why Us",
     "href": "#why-us"
-  },
-  {
-    "name": "Testimonials",
-    "href": "#testimonials"
   }
 ];
 

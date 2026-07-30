@@ -10,7 +10,6 @@ import AboutSection from './HomePage/sections/About';
 import ServicesSection from './HomePage/sections/Services';
 import GallerySection from './HomePage/sections/Gallery';
 import WhyUsSection from './HomePage/sections/WhyUs';
-import TestimonialsSection from './HomePage/sections/Testimonials';
 import ContactSection from './HomePage/sections/Contact';
 
 export default function HomePage(): React.JSX.Element {
@@ -25,8 +24,6 @@ export default function HomePage(): React.JSX.Element {
   <GallerySection />
 
   <WhyUsSection />
-
-  <TestimonialsSection />
 
   <ContactSection />
     </>
